@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        :root{
+            --primary-color : brown;
+          --custom-width : 330px;
+
+        }
+
+        .container{
+            background-color: pink;
+            height:650px;
+            border: 2px solid black;
+            display : flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .box{
+
+            /* these are called variables where we create variable where we have to define and we can use when we want either in root or braces; */
+          --primary-color : brown;
+          --custom-width : 330px;
+            background-color: blanchedalmond;
+
+            width: var(--custom-width);
+            height: 330px;
+            border: 2px solid var(--primary-color);
+            margin: 5px;
+            padding: 5px;
+            /* box-shadow: -10px 15px var(--primary-color); */
+            /* box-shadow: 10px 15px 50px brown; */
+            /* box-shadow: 10px 15px 5px 20px rgb(214, 194, 194); */
+            /* box-shadow:inset 10px 1px 100px rgba(52, 2, 27, 0.4); */
+            /* box-shadow: 10px 15px 50px brown; */
+            box-shadow: 10px 15px 50px  brown , 15px 8px green;
+
+            
+            
+
+
+        }
+
+        #head1{
+            /* text-shadow: 2px 1px 5px black; */
+             /* text-shadow: yellow 2px 3px 2px; */
+             /* text-shadow: yellow 2px 3px; */
+             text-shadow: 12px 13px 2px red , 12px 8px 5px yellow , 5px 5px 5px blue;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+           <h2 id = "head1">welcome to aditya coding </h2>
+           <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa asperiores tenetur eligendi, blanditiis dicta nostrum earum officiis neque dolores alias dolorem natus enim ullam ipsam animi ratione porro corporis amet!</p>
+
+        </div>
+    </div>
+    
+</body>
+</html>

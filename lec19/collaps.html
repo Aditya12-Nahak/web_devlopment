@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .box{
+            border: 1px solid black;
+            overflow: auto;
+            /* in this it will automatically decide what amount of box he need to store all the conatiner elements inside it  */
+        }
+
+        .item{
+            width: 200px;
+            height: 200px;
+            background-color: blanchedalmond;
+            border: 2px solid green;
+            margin : 5px;
+            padding: 5px;
+        float: left;
+    }
+        
+    
+            /* float:left;
+        } */
+            /* in this parent class collapsed to handle this overflow we will do in oparent class overflow auto */
+
+          #item3{
+             float: right;
+          }
+
+          #item2{
+        float: right;
+          }
+
+          #item1{
+          float: right;
+          }
+        
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="item" id = "item1">A</div>
+        <div class="item" id = "item2">B</div>
+        <div class="item" id = "item3">C</div>
+    </div>
+</body>
+</html>

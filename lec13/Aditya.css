@@ -1,0 +1,12 @@
+h1{
+    font-size: medium;
+    text-allign: center;
+    
+}
+
+p{
+    background-color: brown;
+
+    /* will get lless priority as compared to inline and inyternalcss; */
+
+}

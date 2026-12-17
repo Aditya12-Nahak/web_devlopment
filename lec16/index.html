@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            /* padding:0; */
+        }
+        .box{
+            /* if i mark display inline then the margine and width wont work in this due to inline function */
+            /* display: inline; */
+            width: 500px;
+            height: 300px;
+            border: 1px solid;
+            box-sizing: border-box;
+            padding: 60px;          
+            /* here is the change in the border box with padding check this out */
+        }
+
+        span{
+            border: 2px solid goldenrod;
+            width: 300px;
+            height: 200px;
+            margin: 10px;
+            padding: 10px;
+
+            display: inline-block;
+            /* display: block; */
+
+            /* display: block; ths works as a block  but not inline but if you want inline as well as block then inline-block function we will use*/
+
+
+            /* in inline function we cannot add width and height and padding and margine takes place but margine only in horizontal;      after marking display block then everything will behave as a box or block and everything will be applied */
+
+        }
+        /* div{
+            border:1px solid red;
+            width: 300px;
+            height: 300px;
+            padding: 60px;
+            margin: 50px;
+        } */
+
+
+    </style>
+</head>
+<body>
+
+    <!-- <div>
+        welcome to Aditya Coding club
+    </div>
+
+    <div>
+        welcome to Aditya coding.2
+    </div> -->
+
+    <h1 class="box">welcome to Aditya cooding</h1>
+
+    <span>Aditya is a good boy </span>
+    <span>Aditya is studying on 10-12-2026</span>
+
+    <span>Aditya is a good boy </span>
+    <span>Aditya is studying on 10-12-2026</span> 
+     <span>Aditya is a good boy </span>
+     
+    <span>Aditya is a good boy </span>
+    <span>Aditya is studying on 10-12-2026</span>
+     <span>Aditya is a good boy </span>
+    <span>Aditya is studying on 10-12-2026</span>
+     <span>Aditya is a good boy </span>
+     
+
+    <span>Aditya is studying on 10-12-2026</span>
+     <span>Aditya is a good boy </span>
+    <span>Aditya is studying on 10-12-2026</span>
+
+    
+
+    
+</body>
+</html>
